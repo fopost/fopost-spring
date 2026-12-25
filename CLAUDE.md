@@ -87,7 +87,7 @@ parsed body reorders keys and the signature will not match. The comparison is
 
 ## Parent dependency
 
-`pom.xml` pins `com.fopost:fopost-java:0.3.0`, which resolves from Maven Central. Both workflows
+`pom.xml` pins `com.fopost:fopost-java:0.4.0`, which resolves from Maven Central. Both workflows
 run plain `mvn -B verify` against it; nothing is built from source. Bumping the parent is a change
 to `<fopost-java.version>` and nothing else.
 
