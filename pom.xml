@@ -6,7 +6,7 @@
 
   <groupId>com.fopost</groupId>
   <artifactId>fopost-spring-boot-starter</artifactId>
-  <version>0.2.0</version>
+  <version>0.3.0</version>
   <packaging>jar</packaging>
 
   <name>fopost-spring-boot-starter</name>
@@ -47,7 +47,7 @@
     <jackson.version>2.21.7</jackson.version>
     <log4j2.version>2.25.5</log4j2.version>
     <tomcat.version>10.1.59</tomcat.version>
-    <fopost-java.version>0.3.0</fopost-java.version>
+    <fopost-java.version>0.4.0</fopost-java.version>
   </properties>
 
   <dependencyManagement>
